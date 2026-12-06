@@ -609,7 +609,7 @@
         const product = products.find(item => item.id === id);
         return `${qty}x ${product.name} (${money(product.price * qty)})`;
       });
-      if (lines.length) window.open(`https://wa.me/5521995561786?text=${encodeURIComponent(`Olá! Quero fazer este pedido:\n${lines.join("\n")}\nTotal: ${document.getElementById("cartSubtotal").textContent}`)}`, "_blank", "noopener");
+     if (lines.length) window.open(`https://wa.me/5521995561786?text=${encodeURIComponent(`Olá! Quero fazer este pedido:\n${lines.join("\n")}\nTotal: ${document.getElementById("cartSubtotal").textContent}`)}`, "_blank", "noopener");
     });
     document.getElementById("favoritesButton").addEventListener("click", () => {
       activeCategory = "Todos";
